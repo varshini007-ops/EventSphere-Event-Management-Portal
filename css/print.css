@@ -1,0 +1,92 @@
+
+/* =================================
+   EVENTSPHERE - PRINT STYLES
+================================= */
+
+@media print {
+
+    @page {
+        size: A4 portrait;
+        margin: 12mm;
+    }
+
+    html,
+    body {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: white !important;
+        color: #30251F !important;
+        overflow: visible !important;
+    }
+
+    nav,
+    footer,
+    .no-print,
+    button {
+        display: none !important;
+    }
+
+    main.container,
+    .container,
+    .row,
+    .col-lg-8 {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    #confirmationMessage {
+        display: none !important;
+    }
+
+    #digitalTicket {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: 1px solid #C49A5A !important;
+        border-radius: 10px !important;
+        box-shadow: none !important;
+        overflow: visible !important;
+        background: white !important;
+        page-break-inside: avoid !important;
+    }
+
+    #digitalTicket .card-body {
+        padding: 25px !important;
+    }
+
+    #digitalTicket .p-4,
+    #digitalTicket .p-3 {
+        padding: 20px !important;
+    }
+
+    #digitalTicket .row {
+        display: flex !important;
+        flex-wrap: wrap !important;
+    }
+
+    #digitalTicket .col-sm-6 {
+        display: block !important;
+        width: 50% !important;
+    }
+
+    #digitalTicket h3 {
+        font-size: 22px !important;
+    }
+
+    #digitalTicket p,
+    #digitalTicket strong {
+        font-size: 13px !important;
+    }
+
+    #digitalTicket,
+    #digitalTicket * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}

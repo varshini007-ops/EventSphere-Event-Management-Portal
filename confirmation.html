@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booking Confirmation | EventSphere</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/print.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-dark" style="background-color: #60412F;">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold fs-4" href="index.html">
+                <i class="bi bi-calendar-event"></i> EventSphere
+            </a>
+
+            <a href="events.html" class="btn btn-outline-light">
+                Explore Events
+            </a>
+
+        </div>
+    </nav>
+
+    <!-- Confirmation -->
+    <main class="container py-5">
+
+        <div class="text-center mb-4">
+
+            <i class="bi bi-check-circle-fill"
+                style="font-size: 65px; color: #4C9B69;"></i>
+
+            <h1 class="fw-bold mt-3">Booking Confirmed!</h1>
+
+            <p class="text-muted">
+                Your demo booking has been successfully confirmed.
+            </p>
+
+        </div>
+
+        <!-- Digital Ticket -->
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div id="confirmationMessage"></div>
+
+                <div id="digitalTicket"
+                    class="card border-0 shadow rounded-4 overflow-hidden">
+
+                    <div class="p-4 text-white"
+                        style="background-color: #60412F;">
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <div>
+                                <h4 class="fw-bold mb-1">EventSphere</h4>
+                                <p class="mb-0 small">DIGITAL EVENT TICKET</p>
+                            </div>
+
+                            <i class="bi bi-ticket-perforated fs-1"></i>
+
+                        </div>
+
+                    </div>
+
+                    <div class="card-body p-4" id="ticketContent">
+
+                        <!-- Ticket details will load here -->
+
+                    </div>
+
+                    <div class="p-3 text-center"
+                        style="background-color: #EFE5D8;">
+
+                        <p class="mb-0 small">
+                            Thank you for choosing EventSphere!
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-4 d-flex justify-content-center gap-3 flex-wrap">
+
+                    <button onclick="window.print()"
+                        class="btn text-white px-4"
+                        style="background-color: #60412F;">
+                        <i class="bi bi-printer"></i> Print Ticket
+                    </button>
+
+                    <a href="bookings.html"
+                        class="btn btn-outline-secondary px-4">
+                        My Bookings
+                    </a>
+
+                    <a href="index.html"
+                        class="btn btn-outline-secondary px-4">
+                        Home
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center text-white py-4 mt-5"
+        style="background-color: #60412F;">
+
+        <h5 class="fw-bold">EventSphere</h5>
+
+        <p class="mb-0">© 2026 EventSphere. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/confirmation.js"></script>
+
+</body>
+</html>

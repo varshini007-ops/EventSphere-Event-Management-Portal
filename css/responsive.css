@@ -1,0 +1,28 @@
+/* =================================
+   EVENTSPHERE - RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+}
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}

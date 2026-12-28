@@ -1,0 +1,45 @@
+
+/* =================================
+   EVENTSPHERE - GLOBAL DESIGN
+================================= */
+
+:root {
+    --primary: #60412F;
+    --secondary: #896448;
+    --accent: #C49A5A;
+    --background: #F8F3EA;
+    --surface: #FFFFFF;
+    --text: #30251F;
+    --muted: #81766C;
+    --border: #E9DED0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+html {
+    scroll-behavior: smooth;
+}
